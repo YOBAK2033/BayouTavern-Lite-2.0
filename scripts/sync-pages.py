@@ -20,9 +20,9 @@ def get(url, limit, token=False):
     return data
 
 def prepare(release, fetch, output):
-    match = re.fullmatch(r'v(2)\.(\d{1,2})\.(\d{1,2})', release['tag_name'])
+    match = re.fullmatch(r'v(2|3)\.(\d{1,2})\.(\d{1,2})', release['tag_name'])
     if not match or release.get('draft') or release.get('prerelease'):
-        raise ValueError('Expected a stable Lite 2.x.x release')
+        raise ValueError('Expected a stable Lite 2.x.x or 3.x.x release')
     version = release['tag_name'][1:]
     names = {'web': f'BayouTavern-Lite-{version}.html', 'android': f'BayouTavern-Lite-{version}-android.apk'}
     assets = {asset['name']: asset for asset in release['assets'] if asset.get('state') == 'uploaded'}

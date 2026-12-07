@@ -1,17 +1,16 @@
 {
-  "version": "2.0.16",
-  "versionCode": 20016,
+  "version": "3.0.0",
+  "versionCode": 30000,
   "applicationId": "studio.bayoucard.lite",
-  "publishedAt": "2026-10-30T08:45:16.760596+00:00",
-  "notes": "维护更新：Lite 2.0.16\n\n- 开场方案按所选身份及已填写资料筛选，随机选择只使用可用方案，更换身份后重新判断。\n- 修复先描述动作、转向明确角色再轻声提问时，完整提问可能漏投的问题；继续保护未说出口的内容与知情范围。\n- 纳入物品待拾取入口、容量与仓库存放、关系结算对象、移动后的事件与成就检查、存档升级入口及导出后再次下载等修复。\n- 纳入记忆主题词、来源及时间范围处理、重新归档、上下文去重和模型请求取消/超时/迟到保护等改进。记忆仍按3/6/12轮与内容量兜底。\n- 群聊不提供成员私信；私聊线下由角色本人完整回复，群聊线下由旁白整段叙事。包含桌面表情入口及精灵战斗HP布局调整。\n\n网页与Android采用同一业务源码。APK沿用原包名和发布签名，版本码20016；请直接覆盖更新，不要先卸载。设置页底部版本号可手动检查更新；Android最终安装仍需系统确认。\n\n这是供当前使用的维护版本，不代表全部玩法与模型质量验收完成。部分模型仍可能出现时间、主体、战斗叙事或摘要偏差，核心状态以实际规则记录为准。构建、定向回归、APK签名和对齐检查已通过，本轮没有连接真机，未宣称已完成真机覆盖安装验证。更新不会主动清空资料，建议保留标准存档备份。\n\n附件仅含程序及校验信息，不附带私人卡片、测试存档或API配置。\n",
+  "notes": "BayouTavern Lite 3.0.0\n\n- 内置银月OL正式角色卡；周子昂OL展示灰色封面与简介，请联系作者获取正式角色卡进行解锁。\n- 修复电脑版主页能看到银月、卡包却不显示的问题，卡库和现有对话无需清空。\n- 仅点击「开始游玩」时检查主模型配置；缺少地址、Key或模型名会引导配置，浏览卡包和简介不受影响。\n- 更新卡包展示、教程、语音朗读及上下文和记忆设置说明。正式作者卡保持只读且不能从程序导出，游玩存档备份保留。\n- 顶部「安卓版」直接下载本版APK；在线页和下载HTML使用同一份单文件网页。\n\n在线游玩：https://yobak2033.github.io/BayouTavern-Lite-2.0/\n\nAndroid 8.0及以上。沿用原应用包名和发布签名，版本码30000；已有版本请覆盖安装，不要先卸载。网页初次加载文件较大，也可下载HTML后用浏览器打开；生成对话仍需联网连接自己的模型服务。\n\n附件只有网页、APK和校验表，不含API配置、私人存档或可编辑作者工程。已检查构建、针对性回归、APK签名和资源一致性；本轮未连接安卓真机，真机覆盖安装及游玩表现仍需反馈。\n",
   "web": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v2.0.16/BayouTavern-Lite-2.0.16.html",
-    "size": 63957798,
-    "sha256": "e37d40f490ccd45e2f60f60ceb72539987730bf6cacbd6978fc3902283435839"
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.0/BayouTavern-Lite-3.0.0.html",
+    "size": 123414328,
+    "sha256": "5e09c835abf9e6f63452ae0eb6e2ad7c8535268cb1401d2c5c94cf29dacfb479"
   },
   "android": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v2.0.16/BayouTavern-Lite-2.0.16-android.apk",
-    "size": 45329091,
-    "sha256": "e22c3cde4afae8d24d9ef4c7936c4df5b6644bcfcfbff7d11c6d791070a99c53"
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.0/BayouTavern-Lite-3.0.0-android.apk",
+    "size": 90387057,
+    "sha256": "dda7c3dbccab5585e7ff92965bede97ee66290f8fff1b94c5ee06b8f9f7d9609"
   }
 }
