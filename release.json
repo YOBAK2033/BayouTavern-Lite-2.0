@@ -1,16 +1,16 @@
 {
-  "version": "3.0.0",
-  "versionCode": 30000,
+  "version": "3.0.2",
+  "versionCode": 30002,
   "applicationId": "studio.bayoucard.lite",
-  "notes": "BayouTavern Lite 3.0.0\n\n- 内置银月OL正式角色卡；周子昂OL展示灰色封面与简介，请联系作者获取正式角色卡进行解锁。\n- 修复电脑版主页能看到银月、卡包却不显示的问题，卡库和现有对话无需清空。\n- 仅点击「开始游玩」时检查主模型配置；缺少地址、Key或模型名会引导配置，浏览卡包和简介不受影响。\n- 更新卡包展示、教程、语音朗读及上下文和记忆设置说明。正式作者卡保持只读且不能从程序导出，游玩存档备份保留。\n- 顶部「安卓版」直接下载本版APK；在线页和下载HTML使用同一份单文件网页。\n\n在线游玩：https://yobak2033.github.io/BayouTavern-Lite-2.0/\n\nAndroid 8.0及以上。沿用原应用包名和发布签名，版本码30000；已有版本请覆盖安装，不要先卸载。网页初次加载文件较大，也可下载HTML后用浏览器打开；生成对话仍需联网连接自己的模型服务。\n\n附件只有网页、APK和校验表，不含API配置、私人存档或可编辑作者工程。已检查构建、针对性回归、APK签名和资源一致性；本轮未连接安卓真机，真机覆盖安装及游玩表现仍需反馈。\n",
+  "notes": "- 银月OL已内置，使用作者最新修订的角色卡。周子昂OL可先查看封面和简介，导入作者提供的正式卡后即可开始游玩。\n- 安卓缩短打开对话和进入开场资料页的等待。设置里可开关模型头像，关闭后玩家消息靠右显示，双方气泡均为圆角。\n- 导入角色卡、备份和恢复存档时会显示进度。安卓获取模型和发送对话使用原生网络连接。\n- 网页顶部的「安卓版」可直接下载同版 APK。单文件网页也可下载到本地，用浏览器打开。\n\n[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)\n",
   "web": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.0/BayouTavern-Lite-3.0.0.html",
-    "size": 123414328,
-    "sha256": "5e09c835abf9e6f63452ae0eb6e2ad7c8535268cb1401d2c5c94cf29dacfb479"
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.2/BayouTavern-Lite-3.0.2.html",
+    "size": 126312853,
+    "sha256": "70b30eda7483144a546fdc391c9bb9da309234c532ae6a2301454e6dfbd4b464"
   },
   "android": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.0/BayouTavern-Lite-3.0.0-android.apk",
-    "size": 90387057,
-    "sha256": "dda7c3dbccab5585e7ff92965bede97ee66290f8fff1b94c5ee06b8f9f7d9609"
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.2/BayouTavern-Lite-3.0.2-android.apk",
+    "size": 92228279,
+    "sha256": "f8339d4c983fa02a1f427e32cb2f2f07b6361b31289dd71ca955de37c7890622"
   }
 }
