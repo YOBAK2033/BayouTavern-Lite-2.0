@@ -1,16 +1,16 @@
 {
-  "version": "3.0.4",
-  "versionCode": 30004,
+  "version": "3.0.5",
+  "versionCode": 30005,
   "applicationId": "studio.bayoucard.lite",
-  "notes": "- 安卓设置首页的头像、用户名、按钮和八个入口整体上移 10 px。\n- 修复夜间模式下资源图册、开场身份输入框与下拉选项的配色。\n- 更新内置银月卡，首次命中未开放互动时按作者规则即时结算。\n\n[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)\n",
+  "notes": "- 新增可拖动的 BUG 反馈按钮，点击即可保存问题报告 TXT，方便发给作者排查。\n- 普通回复失败可手动重试，保留原输入，并防止重复操作和重复结算。\n- 优化网络、模型服务和互动判定的错误说明；重新进入时保留开场失败原因。\n- 问题报告默认附带最近对话、失败输入、请求次数、参数和错误记录，过滤 API Key；仅保存本机，不自动上传。\n\n遇到问题请尽量在退出或重启前导出报告。具体服务商或模型故障仍需结合报告定位，调用次数不等于实际扣费金额。\n\n[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)\n",
   "web": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.4/BayouTavern-Lite-3.0.4.html",
-    "size": 126317364,
-    "sha256": "d063d38873510303367e005f838426b1c09997dbb0270e76dddea0630a7aa33b"
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.5/BayouTavern-Lite-3.0.5.html",
+    "size": 126334194,
+    "sha256": "ef64766f52f0e4c02b234a9431e57fa9e8735bba5a61106e8947d6bee4dda1ea"
   },
   "android": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.4/BayouTavern-Lite-3.0.4-android.apk",
-    "size": 92228807,
-    "sha256": "6605ba51fef48486f6999e7707a6cba5e48854d7c0b26eb45735938274b9a847"
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.5/BayouTavern-Lite-3.0.5-android.apk",
+    "size": 92234715,
+    "sha256": "f152dfbc4312fac9500a8e45861e45c21ff7a4caa971925da4d50dbc6992d8ee"
   }
 }

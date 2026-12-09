@@ -4,15 +4,18 @@
 
 与角色聊天、共同推进剧情，按角色卡规则显示关系、状态、地点、装扮、背包和互动内容。
 
-**[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)** · **[下载单文件网页版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.4/BayouTavern-Lite-3.0.4.html)** · **[下载安卓版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.4/BayouTavern-Lite-3.0.4-android.apk)**
+**[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)** · **[下载单文件网页版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.5/BayouTavern-Lite-3.0.5.html)** · **[下载安卓版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.5/BayouTavern-Lite-3.0.5-android.apk)**
 
-当前版本：**3.0.4**。仓库沿用原地址，在线入口不变。
+当前版本：**3.0.5**。仓库沿用原地址，在线入口不变。
 
 ## 本次更新
 
-- 安卓设置首页的头像、用户名、按钮和八个入口整体上移 10 px。
-- 修复夜间模式下资源图册、开场身份输入框与下拉选项的配色。
-- 更新内置银月卡，首次命中未开放互动时按作者规则即时结算。
+- 新增可拖动的 BUG 反馈按钮，点击即可保存问题报告 TXT，方便发给作者排查。
+- 普通回复失败可手动重试，保留原输入，并防止重复操作和重复结算。
+- 优化网络、模型服务和互动判定的错误说明；重新进入时保留开场失败原因。
+- 问题报告默认附带最近对话、失败输入、请求次数、参数和错误记录，过滤 API Key；仅保存本机，不自动上传。
+
+遇到问题请尽量在退出或重启前导出报告。具体服务商或模型故障仍需结合报告定位，调用次数不等于实际扣费金额。
 
 ## 开始游玩
 
