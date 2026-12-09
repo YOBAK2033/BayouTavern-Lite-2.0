@@ -4,16 +4,15 @@
 
 与角色聊天、共同推进剧情，按角色卡规则显示关系、状态、地点、装扮、背包和互动内容。
 
-**[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)** · **[下载单文件网页版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.2/BayouTavern-Lite-3.0.2.html)** · **[下载安卓版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.2/BayouTavern-Lite-3.0.2-android.apk)**
+**[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)** · **[下载单文件网页版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.4/BayouTavern-Lite-3.0.4.html)** · **[下载安卓版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.4/BayouTavern-Lite-3.0.4-android.apk)**
 
-当前版本：**3.0.2**。仓库沿用原地址，在线入口不变。
+当前版本：**3.0.4**。仓库沿用原地址，在线入口不变。
 
 ## 本次更新
 
-- 银月OL已内置，使用作者最新修订的角色卡。周子昂OL可先查看封面和简介，导入作者提供的正式卡后即可开始游玩。
-- 安卓缩短打开对话和进入开场资料页的等待。设置里可开关模型头像，关闭后玩家消息靠右显示，双方气泡均为圆角。
-- 导入角色卡、备份和恢复存档时会显示进度。安卓获取模型和发送对话使用原生网络连接。
-- 网页顶部的「安卓版」可直接下载同版 APK。单文件网页也可下载到本地，用浏览器打开。
+- 安卓设置首页的头像、用户名、按钮和八个入口整体上移 10 px。
+- 修复夜间模式下资源图册、开场身份输入框与下拉选项的配色。
+- 更新内置银月卡，首次命中未开放互动时按作者规则即时结算。
 
 ## 开始游玩
 
