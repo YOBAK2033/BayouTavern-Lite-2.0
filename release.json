@@ -1,16 +1,16 @@
 {
-  "version": "3.0.5",
-  "versionCode": 30005,
+  "version": "3.0.7",
+  "versionCode": 30007,
   "applicationId": "studio.bayoucard.lite",
-  "notes": "- 新增可拖动的 BUG 反馈按钮，点击即可保存问题报告 TXT，方便发给作者排查。\n- 普通回复失败可手动重试，保留原输入，并防止重复操作和重复结算。\n- 优化网络、模型服务和互动判定的错误说明；重新进入时保留开场失败原因。\n- 问题报告默认附带最近对话、失败输入、请求次数、参数和错误记录，过滤 API Key；仅保存本机，不自动上传。\n\n遇到问题请尽量在退出或重启前导出报告。具体服务商或模型故障仍需结合报告定位，调用次数不等于实际扣费金额。\n\n[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)\n",
+  "notes": "- 新增图片与视频放大查看，图片可连续左右切换；播放控件会在闲置后隐藏，轻触画面即可再次显示。\n- 修复快捷行动后媒体内容未及时显示的问题；时间、地点行动失败时可手动重试，已保存的行动恢复显示时不会重复推进。\n- 改进开场与对话失败的说明和重试处理。修正部分服务的请求兼容问题，保留实际接口错误；遇到鉴权失败不会自动重复请求。\n- 修复部分互动条件和物品结算异常，并补充月光石触发条件检查；不会仅因聊天提到物品就发放奖励。\n- 改进安卓切到后台后的回复恢复、对话删除及记录读取。系统结束应用或网络长时间中断仍可能使回复失败。\n- BUG 报告增加问题摘要，区分当前错误、历史错误、实际请求次数和保存记录；支持直接复制或导出 TXT，自动过滤 API Key。\n- 更新内置银月，并调整教程与 Breeze 音色选择。音色列表可筛选中文女声，也可直接填写音色 ID。\n\n网页版 Edge、Breeze、豆包三家语音仍需可用辅助服务，浏览器直接接入尚未完成；本次音色界面改进不代表在线网页或本地 HTML 已能朗读。模型服务仍可能返回空白、截断或格式不完整的内容；应用会说明原因并保留重试入口。\n\n[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)\n",
   "web": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.5/BayouTavern-Lite-3.0.5.html",
-    "size": 126334194,
-    "sha256": "ef64766f52f0e4c02b234a9431e57fa9e8735bba5a61106e8947d6bee4dda1ea"
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.7/BayouTavern-Lite-3.0.7.html",
+    "size": 126446932,
+    "sha256": "3b4fb16926b18b6258da0ddc99c8815e8716c0b06fa1397a038e23c1e7957139"
   },
   "android": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.5/BayouTavern-Lite-3.0.5-android.apk",
-    "size": 92234715,
-    "sha256": "f152dfbc4312fac9500a8e45861e45c21ff7a4caa971925da4d50dbc6992d8ee"
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.7/BayouTavern-Lite-3.0.7-android.apk",
+    "size": 92284107,
+    "sha256": "8274ab34a8c3141ae3946c218363db4f1bf19a58f95957a4a88952495eb349d8"
   }
 }
