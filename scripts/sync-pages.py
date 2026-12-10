@@ -28,6 +28,9 @@ def prepare(release, fetch, output):
     assets = {asset['name']: asset for asset in release['assets'] if asset.get('state') == 'uploaded'}
     if any(name not in assets for name in [*names.values(), 'SHA256SUMS.txt']):
         raise ValueError('Upload HTML, APK and SHA256SUMS.txt before publishing')
+    windows_name = f'BayouTavern-Lite-{version}.exe'
+    if windows_name in assets:
+        names['windows'] = windows_name
     def url(asset):
         expected = ROOT + release['tag_name'] + '/' + asset['name']
         if asset['browser_download_url'] != expected:
