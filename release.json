@@ -1,21 +1,16 @@
 {
-  "version": "3.0.9",
-  "versionCode": 30009,
+  "version": "3.0.17",
+  "versionCode": 30017,
   "applicationId": "studio.bayoucard.lite",
-  "notes": "- 卡包详情新增「选择存档更新」。安装兼容的角色卡更新后，可以只升级勾选的旧对话，也可以一次更新所有兼容存档。\n- 安卓按卡保存大型数据，减少删卡时复制其他卡的等待。由旧版升级后，单文件资料库首次删除大卡仍可能较慢。\n- 近期完整对话自动保留 6 轮，摘要整理会保留有来源的玩家纠正。自行设置的轮数继续生效。\n- 手机对话标题居中，记忆页的排序、显示归档和重新整理收进右上角菜单。开局身份按原文一次确认，物品、权限和关系仍按角色卡规则结算。\n- 问题反馈可选最近 1 至 10 轮，默认 1 轮。复制或下载的报告包含这些互动已有的耗时、调用、用量和失败记录。优化开场网络故障提示，以及收到合格正文但缺少状态时的重试。\n\n本地小模型目前只记录实验性地点判断，正式状态继续沿用原有结算流程。网页语音仍需可用的辅助服务。此版提供 Windows、安卓和单文件网页，内置银月 1.0.0。\n\n[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)\n",
+  "notes": "本次公测更新安卓版和网页版。升级前请先备份存档。安卓用户请直接覆盖安装，保留原应用和资料目录。\n\n- 新增四节新手引导。首次打开时按「下一步」了解各项功能，无需填写 Key。完成后可以用示例对话练习长按或右键，长按或右键点击列表中的示例对话可删除。\n- 主模型配置中已预填 DeepSeek 官方 V4.1 Flash。使用这项服务时，点「编辑」，填入自己的 API Key 后保存即可。已有配置可以继续使用。\n- 卡包加入 DS酱 4.0 游玩预设，默认关闭。开启后可选择文风与基调，会增加每轮输入用量。卡包右上角的三个点可管理导入、删除和排序。\n- 内置银月 OL 1.0.4。已有旧卡的玩家请按卡包提示选择需要升级的存档。优化称呼、睡眠转场、状态补全和重试处理，减少已有正文却无法保存的情况。\n- 优化分支、重置与消息分享。问题反馈报告包含本窗口的互动、状态和记忆，请先检查隐私信息，再决定是否分享。\n\n[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/) · [反馈问题](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/issues)",
   "web": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.9/BayouTavern-Lite-3.0.9.html",
-    "size": 129396663,
-    "sha256": "4de32ca000f459d55e0f349e6c3474ee172d05a2fbc24667b53891cab42b25d7"
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.17/BayouTavern-Lite-3.0.17.html",
+    "size": 129987004,
+    "sha256": "d0d393306b36b51c7e10a2b0937d924914e273ae9cb1851daef6e6ef78d81360"
   },
   "android": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.9/BayouTavern-Lite-3.0.9-android.apk",
-    "size": 94512978,
-    "sha256": "176d07ef006b887864e0dc9a340fa7cf1835af86b9f429003016dc296abf8648"
-  },
-  "windows": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.9/BayouTavern-Lite-3.0.9.exe",
-    "size": 194161193,
-    "sha256": "c01fc76d7543beaa879d431e840dad11bf18727bdebf847babb485b962f63902"
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.17/BayouTavern-Lite-3.0.17-android.apk",
+    "size": 94694386,
+    "sha256": "1625fada40cc5fb7a28fc05d6f477f7c5d2a8eaf3104f2e4e51dc66068bfab36"
   }
 }
