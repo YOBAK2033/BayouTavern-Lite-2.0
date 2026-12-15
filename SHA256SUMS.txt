@@ -1,2 +1,2 @@
-1625fada40cc5fb7a28fc05d6f477f7c5d2a8eaf3104f2e4e51dc66068bfab36  BayouTavern-Lite-3.0.17-android.apk
-d0d393306b36b51c7e10a2b0937d924914e273ae9cb1851daef6e6ef78d81360  BayouTavern-Lite-3.0.17.html
+8a2280a6e7be427607c3228fdfe77a8b51d37c596344dc6f5667722422f7ad94  BayouTavern-Lite-3.0.18-android.apk
+b1af7d74baeab2c33009117ffcc7ef0041420927d5ca75dfa252b96bd38c7ea5  BayouTavern-Lite-3.0.18.html

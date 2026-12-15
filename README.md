@@ -4,19 +4,20 @@
 
 与角色聊天、共同推进剧情，按角色卡规则显示关系、状态、地点、装扮、背包和互动内容。
 
-**[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)** · **[下载单文件网页版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.17/BayouTavern-Lite-3.0.17.html)** · **[下载安卓版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.17/BayouTavern-Lite-3.0.17-android.apk)**
+**[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/)** · **[下载单文件网页版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.18/BayouTavern-Lite-3.0.18.html)** · **[下载安卓版](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.18/BayouTavern-Lite-3.0.18-android.apk)**
 
-安卓和网页当前公测版为 **3.0.17**。[Windows 版仍为 3.0.9](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.9/BayouTavern-Lite-3.0.9.exe)。
+安卓和网页当前公测版为 **3.0.18**。[Windows 版仍为 3.0.9](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.9/BayouTavern-Lite-3.0.9.exe)。
 
 ## 本次更新
 
-本次公测更新安卓版和网页版。升级前请先备份存档。安卓用户请直接覆盖安装，保留原应用和资料目录。
+升级前请先导出存档。安卓请直接覆盖安装，保留原应用。使用本地网页的玩家，请先在原文件中备份，更新后用新版继续游玩，避免用旧版写回同一资料库。
 
-- 新增四节新手引导。首次打开时按「下一步」了解各项功能，无需填写 Key。完成后可以用示例对话练习长按或右键，长按或右键点击列表中的示例对话可删除。
-- 主模型配置中已预填 DeepSeek 官方 V4.1 Flash。使用这项服务时，点「编辑」，填入自己的 API Key 后保存即可。已有配置可以继续使用。
-- 卡包加入 DS酱 4.0 游玩预设，默认关闭。开启后可选择文风与基调，会增加每轮输入用量。卡包右上角的三个点可管理导入、删除和排序。
-- 内置银月 OL 1.0.4。已有旧卡的玩家请按卡包提示选择需要升级的存档。优化称呼、睡眠转场、状态补全和重试处理，减少已有正文却无法保存的情况。
-- 优化分支、重置与消息分享。问题反馈报告包含本窗口的互动、状态和记忆，请先检查隐私信息，再决定是否分享。
+- 点输入框左侧的地球图标，可以看到本对话的累计用量和每个模型配置的用量。删除消息或配置不会扣掉已有记录。重置会保留上一次的用量，再加上重新生成的用量。新分支从 0 开始。
+- 统计采用服务商返回的 token 数量。旧记录不完整时只能统计已知部分。显示「≥」代表至少消耗了这些，显示「未记录」代表没有可确认的数值。
+- 长按消息或用鼠标右键时，操作菜单会贴近按下的位置。靠近屏幕边缘时自动向内展开。
+- 加快长对话和图鉴打开速度。逐字显示时自动跟到底部，向上翻看记录时可以停住。
+- 改善安卓和本地网页保存大对话时的稳定性，减少因少量重复状态字段而要求重试的情况。中断后若能恢复待发送内容，可自行决定是否重试。
+- 简化 BUG 反馈说明。下载的报告可能包含互动、状态和记忆，请检查隐私后再分享。
 
 ## 开始游玩
 
@@ -35,6 +36,6 @@
 
 [版本记录和下载](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases) · [问题反馈](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/issues)
 
-3.0.17 发布附件包含安卓版、单文件网页版和 SHA-256 校验表，不包含私人存档、个人 API 密钥或可编辑作者工程。周子昂完整角色卡需另行导入。
+3.0.18 发布附件包含安卓版、单文件网页版和 SHA-256 校验表，不包含私人存档、个人 API 密钥或可编辑作者工程。周子昂完整角色卡需另行导入。
 
 在线页与安卓更新清单随正式 Release 同步。仓库根目录的 index.html 是入口说明，下载请使用上方链接。
