@@ -1,2 +1,1 @@
-8a2280a6e7be427607c3228fdfe77a8b51d37c596344dc6f5667722422f7ad94  BayouTavern-Lite-3.0.18-android.apk
-b1af7d74baeab2c33009117ffcc7ef0041420927d5ca75dfa252b96bd38c7ea5  BayouTavern-Lite-3.0.18.html
+# GitHub downloads retired. Visit https://play.bayaga.xyz/

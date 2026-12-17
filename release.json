@@ -1,16 +1,5 @@
 {
-  "version": "3.0.18",
-  "versionCode": 30018,
-  "applicationId": "studio.bayoucard.lite",
-  "notes": "升级前请先导出存档。安卓请直接覆盖安装，保留原应用。使用本地网页的玩家，请先在原文件中备份，更新后用新版继续游玩，避免用旧版写回同一资料库。\n\n- 点输入框左侧的地球图标，可以看到本对话的累计用量和每个模型配置的用量。删除消息或配置不会扣掉已有记录。重置会保留上一次的用量，再加上重新生成的用量。新分支从 0 开始。\n- 统计采用服务商返回的 token 数量。旧记录不完整时只能统计已知部分。显示「≥」代表至少消耗了这些，显示「未记录」代表没有可确认的数值。\n- 长按消息或用鼠标右键时，操作菜单会贴近按下的位置。靠近屏幕边缘时自动向内展开。\n- 加快长对话和图鉴打开速度。逐字显示时自动跟到底部，向上翻看记录时可以停住。\n- 改善安卓和本地网页保存大对话时的稳定性，减少因少量重复状态字段而要求重试的情况。中断后若能恢复待发送内容，可自行决定是否重试。\n- 简化 BUG 反馈说明。下载的报告可能包含互动、状态和记忆，请检查隐私后再分享。\n\n[在线游玩](https://yobak2033.github.io/BayouTavern-Lite-2.0/) · [反馈问题](https://github.com/YOBAK2033/BayouTavern-Lite-2.0/issues)",
-  "web": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.18/BayouTavern-Lite-3.0.18.html",
-    "size": 129999836,
-    "sha256": "b1af7d74baeab2c33009117ffcc7ef0041420927d5ca75dfa252b96bd38c7ea5"
-  },
-  "android": {
-    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.18/BayouTavern-Lite-3.0.18-android.apk",
-    "size": 94698514,
-    "sha256": "8a2280a6e7be427607c3228fdfe77a8b51d37c596344dc6f5667722422f7ad94"
-  }
+  "retired": true,
+  "website": "https://play.bayaga.xyz/",
+  "notes": "本地公测已结束，请前往 https://play.bayaga.xyz/ 下载并覆盖安装云端版。"
 }
