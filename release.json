@@ -1,5 +1,13 @@
 {
+  "applicationId": "studio.bayoucard.lite",
+  "version": "3.0.21",
+  "versionCode": 30021,
+  "notes": "上线账号系统和云端存档，修复了一些已知问题。",
+  "android": {
+    "url": "https://github.com/YOBAK2033/BayouTavern-Lite-2.0/releases/download/v3.0.21/BayouTavern-Lite-3.0.21-android.apk",
+    "sha256": "f7c7bf0d6752da6718b554c62dfd705ce190440aefb72b414d95ea45125fd8f9",
+    "size": 3470136
+  },
   "retired": true,
-  "website": "https://play.bayaga.xyz/",
-  "notes": "本地公测已结束，请前往 https://play.bayaga.xyz/ 下载并覆盖安装云端版。"
+  "website": "https://play.bayaga.xyz/"
 }
